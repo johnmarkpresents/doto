@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DOTO: Drive One To One</title>
+<meta name="description" content="Drive anywhere on a 1:1 map of the real world. Roll a random vehicle, then explore, deliver, race and smash your way through towns that live from dawn to night.">
+<meta property="og:title" content="DOTO: Drive One To One">
+<meta property="og:description" content="Drive anywhere on a 1:1 map of the real world, on a monitor or in VR.">
+<meta property="og:image" content="https://johnmarkpresents.github.io/doto/assets/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site-head">
+    <div class="wrap">
+        <a class="brand" href="index.html"><span class="r">D</span>O<span class="b">T</span>O</a>
+        <nav>
+            <a href="#trailer">Trailer</a>
+            <a href="support.html">Support</a>
+            <a href="privacy.html">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div class="hero">
+        <img src="assets/hero.webp" width="2400" height="775" alt="Manhattan from the air, blending from day on the left to night with lit windows on the right">
+    </div>
+
+    <div class="wrap intro">
+        <p class="tagline">Drive anywhere on a 1:1 map of the real world.</p>
+        <p class="more">Roll a random vehicle, from motorbikes to buses and trucks, then explore, deliver, race and smash your way through towns that live from dawn to night. Free to play, in Early Access.</p>
+        <div class="ctas">
+            <a class="btn primary" href="https://store.steampowered.com/app/5833040/">Wishlist on Steam</a>
+        </div>
+        <p class="platforms">Windows &middot; PC VR</p>
+    </div>
+
+    <section id="trailer">
+        <div class="wrap">
+            <h2>Trailer</h2>
+            <video class="video" src="assets/trailer.mp4" poster="assets/trailer.webp" controls preload="none" playsinline></video>
+        </div>
+    </section>
+
+    <section>
+        <div class="wrap">
+            <h2>What's in it</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>The real world, one to one</h3>
+                    <p>Roads, coastlines, rivers and terrain come from open map data, so the streets are roughly where they really are. The game fills in the towns with simple low-poly buildings, parks and street furniture. Once a map is downloaded, it all runs offline.</p>
+                </div>
+                <div class="card">
+                    <h3>A different ride every time</h3>
+                    <p>Each drive starts with a roll: hatchback, pickup, six-wheel truck, bus, trike, motorbike and more, each with its own stats. Level up for perks, and a plane at level 10.</p>
+                </div>
+                <div class="card">
+                    <h3>Day and night</h3>
+                    <p>The sun follows the real date and place. Streetlights and windows come on as it gets dark. Speed the clock up or pick the time you like.</p>
+                </div>
+                <div class="card">
+                    <h3>Towns with some life</h3>
+                    <p>Traffic lights, buses, taxis, pedestrians, markets and musicians, the odd accident or fire, birds and herds of animals.</p>
+                </div>
+                <div class="card">
+                    <h3>Things to do</h3>
+                    <p>Deliveries, taxi rides, sightseeing, street races and smash sprees. Discover towns and landmarks as you drive, then travel back to them from the map.</p>
+                </div>
+                <div class="card">
+                    <h3>Monitor or VR</h3>
+                    <p>Chase, hood, cockpit, top-down and helicopter cameras on a monitor, or sit in the driver's seat in VR.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="wrap">
+            <h2>Screenshots</h2>
+            <div class="shots" id="shots">
+                <button type="button"><img loading="lazy" src="assets/shots/01_aerial_new_york.webp" alt="New York from the air"></button>
+                <button type="button"><img loading="lazy" src="assets/shots/02_fly_valparaiso.webp" alt="Flying over Valparaíso"></button>
+                <button type="button"><img loading="lazy" src="assets/shots/03_tokyo_motorbike.webp" alt="A motorbike in Tokyo"></button>
+                <button type="button"><img loading="lazy" src="assets/shots/04_smash_landmark_paris.webp" alt="A truck smashing a landmark in Paris"></button>
+                <button type="button"><img loading="lazy" src="assets/shots/05_sky_smash_aircraft.webp" alt="Ramming an aircraft in the sky"></button>
+                <button type="button"><img loading="lazy" src="assets/shots/06_dinos_palma.webp" alt="Dinosaurs in Palma"></button>
+                <button type="button"><img loading="lazy" src="assets/shots/07_cockpit_paris_dusk.webp" alt="Cockpit view in Paris at dusk"></button>
+                <button type="button"><img loading="lazy" src="assets/shots/08_race_madrid_night.webp" alt="A night race in Madrid"></button>
+                <button type="button"><img loading="lazy" src="assets/shots/09_cape_town_aerial_dusk.webp" alt="Cape Town from the air at dusk"></button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-foot">
+    <div class="wrap">
+        <p>&copy; 2026 <a href="../">John Mark Presents</a> &middot; <a href="mailto:johnmarkpresents@gmail.com">johnmarkpresents@gmail.com</a></p>
+        <nav>
+            <a href="support.html">Support</a>
+            <a href="privacy.html">Privacy Policy</a>
+        </nav>
+    </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox">
+    <form method="dialog"><button aria-label="Close">CLOSE &times;</button></form>
+    <img alt="">
+</dialog>
+<script>
+    const box = document.getElementById("lightbox");
+    const big = box.querySelector("img");
+    document.getElementById("shots").addEventListener("click", (e) => {
+        const img = e.target.closest("button")?.querySelector("img");
+        if (!img || !box.showModal) return;
+        big.src = img.src;
+        big.alt = img.alt;
+        box.showModal();
+    });
+    box.addEventListener("click", (e) => { if (e.target === box) box.close(); });
+</script>
+</body>
+</html>
